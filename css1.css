@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/**navbar**/
+#nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    color: white;
+    font-size: larger;
+}
+.system{
+    margin-top: 15px;
+    font-size:larger;
+}
+#loc{
+    display: flex;
+}
+select{
+    height: 54px;
+    width: 40px;
+    border-bottom-left-radius:10% ;
+    border-top-left-radius:10% ;
+}
+input{
+    height: 50px;
+    width: 300px;
+}
+button{
+    height: 54px;
+    width: 46px;
+    background-color: rgb(231, 83, 14);
+    border-bottom-right-radius:10% ;
+    border-top-right-radius:10% ;
+}
+#panal{
+    height: 70px;
+    display: flex;
+    justify-content: stretch;
+}
+/**section**/
+section{
+    height: 500px;
+    width: 100%;
+    background-image: url(https://m.media-amazon.com/images/I/71Ie3JXGfVL._SX3000_.jpg);
+    background-size: cover;
+    font-size: x-large;
+    color: white;
+}
+/**shopping**/
+#see{
+    color: blue;
+}
+#shopping{
+    background-color: #e2e7e6;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
